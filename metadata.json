@@ -1,0 +1,10 @@
+{
+  "name": "Remix DSAE — Delivery Sam Algeria EFS",
+  "description": "منصة توصيل وتنقّل ذكية متكاملة في الجزائر (69 ولاية) مع تتبّع لحظي وخرائط داكنة وبوابة للمتاجر والموصّلين والشركات.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
